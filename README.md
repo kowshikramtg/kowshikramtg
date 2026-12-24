@@ -25,7 +25,7 @@ I like working below the surface — understanding how services communicate, how
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/webmind.svg" width="100%" alt="WebMind — connected systems illustration" />
+<!-- <img src="assets/webmind.svg" width="100%" alt="WebMind — connected systems illustration" /> -->
 
 **01 / [WebMind](https://github.com/kowshikramtg/WebMind)**  
 Self-hostable AI infrastructure for bringing knowledge, data, identity and model providers together.
@@ -33,7 +33,7 @@ Self-hostable AI infrastructure for bringing knowledge, data, identity and model
 <sub>Python · FastAPI · Retrieval · OpenTelemetry</sub>
 </td>
 <td width="50%" valign="top">
-<img src="assets/hiring.svg" width="100%" alt="Hiring Intelligence Engine — semantic matching illustration" />
+<!-- <img src="assets/hiring.svg" width="100%" alt="Hiring Intelligence Engine — semantic matching illustration" /> -->
 
 **02 / [Hiring Intelligence Engine](https://github.com/kowshikramtg/Recruiter-Engine)**  
 Candidate intelligence built around semantic representations, evidence and explainable ranking.
@@ -43,7 +43,7 @@ Candidate intelligence built around semantic representations, evidence and expla
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/resonance.svg" width="100%" alt="ResonanceAI — research map illustration" />
+<!-- <img src="assets/resonance.svg" width="100%" alt="ResonanceAI — research map illustration" /> -->
 
 **03 / [ResonanceAI](https://github.com/kowshikramtg/resonance_ai)**  
 An agentic research workspace for turning early ideas into structured literature insights.
@@ -51,7 +51,7 @@ An agentic research workspace for turning early ideas into structured literature
 <sub>LangGraph · OpenAlex · RAG · FastAPI</sub>
 </td>
 <td width="50%" valign="top">
-<img src="assets/speech.svg" width="100%" alt="Speech research — waveform illustration" />
+<!-- <img src="assets/speech.svg" width="100%" alt="Speech research — waveform illustration" /> -->
 
 **04 / Speech & representation research**  
 Exploring Kannada speech technology, representation quality and practical model evaluation.
@@ -77,7 +77,7 @@ Exploring Kannada speech technology, representation quality and practical model 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kowshikramtg&bg_color=171918&color=d8d5cc&line=b58b68&point=f0e8d8&area=true&area_color=6d6256&hide_border=true&custom_title=Contribution%20record" width="100%" alt="GitHub contribution activity" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kowshikramtg&bg_color=171918&color=d8d5cc&line=b58b68&point=f0e8d8&area=true&area_color=6d6256&hide_border=true&custom_title=Contribution%20record" width="100%" alt="GitHub contribution activity" />
 
 <img src="https://raw.githubusercontent.com/kowshikramtg/kowshikramtg/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution activity animation" />
 
